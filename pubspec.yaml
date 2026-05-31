@@ -1,0 +1,63 @@
+name: visual_flutter_studio
+description: A visual Flutter development environment - build Flutter apps visually instead of writing code manually.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # JSON Serialization
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # File System & Storage
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  file_picker: ^6.1.1
+
+  # UI Components
+  flutter_svg: ^2.0.9
+
+  # Utilities
+  uuid: ^4.2.2
+  collection: ^1.18.0
+
+  # Future: AI Integration
+  # http: ^1.1.0
+  # dio: ^5.4.0
+
+  # Future: Code Generation
+  # analyzer: ^6.3.0
+  # dart_style: ^2.3.4
+
+  # Future: Export System
+  # archive: ^3.4.9
+  # process_run: ^0.14.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.9
+  custom_lint: ^0.5.7
+  riverpod_lint: ^2.3.7
+
+flutter:
+  uses-material-design: true
+
+  # Future asset definitions will go here
+  # assets:
+  #   - assets/icons/
+  #   - assets/templates/

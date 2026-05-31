@@ -1,0 +1,179 @@
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+Analyzing visual_flutter_studio...                              
+../../../.pub-cache/hosted/pub.dev/custom_lint-0.5.11/lib/src/workspace.dart:546:34: Warning: Operand of null-aware operation '?.' has type 'Map<String, VersionConstraint?>' which excludes null.
+ - 'Map' is from 'dart:core'.
+ - 'VersionConstraint' is from 'package:pub_semver/src/version_constraint.dart' ('../../../.pub-cache/hosted/pub.dev/pub_semver-2.1.4/lib/src/version_constraint.dart').
+        .expand((e) => e.pubspec.environment?.keys ?? <String>[])
+                                 ^
+../../../.pub-cache/hosted/pub.dev/custom_lint-0.5.11/lib/src/workspace.dart:556:48: Warning: Operand of null-aware operation '?.' has type 'Map<String, VersionConstraint?>' which excludes null.
+ - 'Map' is from 'dart:core'.
+ - 'VersionConstraint' is from 'package:pub_semver/src/version_constraint.dart' ('../../../.pub-cache/hosted/pub.dev/pub_semver-2.1.4/lib/src/version_constraint.dart').
+            final constraint = project.pubspec.environment?[key];
+                                               ^
+
+   info • Dangling library doc comment • lib/core/theme/app_theme.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/core/theme/notepad_theme.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/core/utils/canvas_math.dart:1:1 • dangling_library_doc_comments
+  error • The method 'Vector3' isn't defined for the type 'CanvasMath' • lib/core/utils/canvas_math.dart:45:43 • undefined_method
+  error • The method 'Vector3' isn't defined for the type 'CanvasMath' • lib/core/utils/canvas_math.dart:52:41 • undefined_method
+   info • Dangling library doc comment • lib/core/utils/id_generator.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/core/utils/json_helpers.dart:1:1 • dangling_library_doc_comments
+  error • Class 'JsonHelpers' can't define static member 'toString' and have instance member 'Object.toString' with the same name • lib/core/utils/json_helpers.dart:30:18 • conflicting_static_and_instance
+   info • Dangling library doc comment • lib/data_models/design_model.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/data_models/project_model.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/data_models/screen_model.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: 'dart:collection' • lib/data_models/screen_model.dart:8:8 • unused_import
+  error • Undefined name 'WidgetType' • lib/data_models/screen_model.dart:40:13 • undefined_identifier
+   info • Dangling library doc comment • lib/data_models/widget_node.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/ai_assistant/data/ai_api_client.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: 'dart:convert' • lib/features/ai_assistant/data/ai_api_client.dart:6:8 • unused_import
+   info • Dangling library doc comment • lib/features/ai_assistant/domain/ai_response_model.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/ai_assistant/domain/ai_service.dart:1:1 • dangling_library_doc_comments
+   info • Use 'const' with the constructor to improve performance • lib/features/ai_assistant/domain/ai_service.dart:42:12 • prefer_const_constructors
+   info • Dangling library doc comment • lib/features/ai_assistant/presentation/ai_panel.dart:1:1 • dangling_library_doc_comments
+  error • Unterminated string literal • lib/features/ai_assistant/presentation/ai_panel.dart:168:83 • unterminated_string_literal
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:170:1 • expected_token
+  error • Too many positional arguments: 1 expected, but 4 found • lib/features/ai_assistant/presentation/ai_panel.dart:170:1 • extra_positional_arguments_could_be_named
+  error • Undefined name 'This' • lib/features/ai_assistant/presentation/ai_panel.dart:170:1 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:170:6 • expected_token
+  error • Undefined name 'module' • lib/features/ai_assistant/presentation/ai_panel.dart:170:6 • undefined_identifier
+  error • The name 'a' isn't defined, so it can't be used in an 'is' expression • lib/features/ai_assistant/presentation/ai_panel.dart:170:16 • type_test_with_undefined_name
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:170:18 • expected_token
+  error • Undefined name 'placeholder' • lib/features/ai_assistant/presentation/ai_panel.dart:170:18 • undefined_identifier
+  error • Expected to find ')' • lib/features/ai_assistant/presentation/ai_panel.dart:170:30 • expected_token
+  error • Unterminated string literal • lib/features/ai_assistant/presentation/ai_panel.dart:170:57 • unterminated_string_literal
+  error • Unterminated string literal • lib/features/ai_assistant/presentation/ai_panel.dart:176:33 • unterminated_string_literal
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:177:1 • expected_token
+  error • Illegal character '8226' • lib/features/ai_assistant/presentation/ai_panel.dart:177:1 • illegal_character
+  error • Too many positional arguments: 1 expected, but 17 found • lib/features/ai_assistant/presentation/ai_panel.dart:177:1 • extra_positional_arguments_could_be_named
+  error • Undefined name '•' • lib/features/ai_assistant/presentation/ai_panel.dart:177:1 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:177:3 • expected_token
+  error • Undefined name 'Create' • lib/features/ai_assistant/presentation/ai_panel.dart:177:3 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:177:10 • expected_token
+  error • Undefined name 'a' • lib/features/ai_assistant/presentation/ai_panel.dart:177:10 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:177:12 • expected_token
+  error • Undefined name 'login' • lib/features/ai_assistant/presentation/ai_panel.dart:177:12 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:177:18 • expected_token
+  error • Undefined name 'screen' • lib/features/ai_assistant/presentation/ai_panel.dart:177:18 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:178:1 • expected_token
+  error • Illegal character '8226' • lib/features/ai_assistant/presentation/ai_panel.dart:178:1 • illegal_character
+  error • Undefined name '•' • lib/features/ai_assistant/presentation/ai_panel.dart:178:1 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:178:3 • expected_token
+  error • Undefined name 'Add' • lib/features/ai_assistant/presentation/ai_panel.dart:178:3 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:178:7 • expected_token
+  error • Undefined name 'a' • lib/features/ai_assistant/presentation/ai_panel.dart:178:7 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:178:9 • expected_token
+  error • Undefined name 'navigation' • lib/features/ai_assistant/presentation/ai_panel.dart:178:9 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:178:20 • expected_token
+  error • Undefined name 'bar' • lib/features/ai_assistant/presentation/ai_panel.dart:178:20 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:179:1 • expected_token
+  error • Illegal character '8226' • lib/features/ai_assistant/presentation/ai_panel.dart:179:1 • illegal_character
+  error • Undefined name '•' • lib/features/ai_assistant/presentation/ai_panel.dart:179:1 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:179:3 • expected_token
+  error • Undefined name 'Make' • lib/features/ai_assistant/presentation/ai_panel.dart:179:3 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:179:8 • expected_token
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:179:13 • expected_token
+  error • Undefined name 'button' • lib/features/ai_assistant/presentation/ai_panel.dart:179:13 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:179:20 • expected_token
+  error • Undefined name 'blue' • lib/features/ai_assistant/presentation/ai_panel.dart:179:20 • undefined_identifier
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:179:24 • expected_token
+  error • Unterminated string literal • lib/features/ai_assistant/presentation/ai_panel.dart:179:25 • unterminated_string_literal
+  error • Expected to find ',' • lib/features/ai_assistant/presentation/ai_panel.dart:180:17 • expected_token
+   info • Dangling library doc comment • lib/features/ai_assistant/state/ai_provider.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: '../domain/ai_response_model.dart' • lib/features/ai_assistant/state/ai_provider.dart:9:8 • unused_import
+   info • Dangling library doc comment • lib/features/canvas/domain/canvas_snapping_engine.dart:1:1 • dangling_library_doc_comments
+warning • The value of the local variable 'snappedWidth' isn't used • lib/features/canvas/domain/canvas_snapping_engine.dart:108:9 • unused_local_variable
+warning • The value of the local variable 'snappedHeight' isn't used • lib/features/canvas/domain/canvas_snapping_engine.dart:109:9 • unused_local_variable
+   info • Dangling library doc comment • lib/features/canvas/domain/node_interaction_handler.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/canvas/presentation/canvas_area.dart:1:1 • dangling_library_doc_comments
+warning • The member 'state' can only be used within 'package:state_notifier/state_notifier.dart' or a test • lib/features/canvas/presentation/canvas_area.dart:48:57 • invalid_use_of_visible_for_testing_member
+warning • The member 'state' can only be used within instance members of subclasses of 'package:state_notifier/state_notifier.dart' • lib/features/canvas/presentation/canvas_area.dart:48:57 • invalid_use_of_protected_member
+   info • Use 'const' with the constructor to improve performance • lib/features/canvas/presentation/canvas_area.dart:104:21 • prefer_const_constructors
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'Rect'.  • lib/features/canvas/presentation/canvas_area.dart:140:19 • argument_type_not_assignable
+   info • Dangling library doc comment • lib/features/canvas/presentation/canvas_grid.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/canvas/presentation/canvas_node_renderer.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/canvas/presentation/resize_handles.dart:1:1 • dangling_library_doc_comments
+   info • Use 'const' for final variables initialized to a constant value • lib/features/canvas/presentation/resize_handles.dart:22:5 • prefer_const_declarations
+   info • Dangling library doc comment • lib/features/canvas/presentation/snap_guides.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/canvas/state/canvas_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/canvas/state/canvas_transformation_provider.dart:1:1 • dangling_library_doc_comments
+   info • Use 'const' for final variables initialized to a constant value • lib/features/canvas/state/canvas_transformation_provider.dart:102:5 • prefer_const_declarations
+   info • Dangling library doc comment • lib/features/code_generator/domain/code_generator_service.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: '../../../data_models/design_model.dart' • lib/features/code_generator/domain/code_generator_service.dart:6:8 • unused_import
+   info • Dangling library doc comment • lib/features/code_generator/domain/flutter_generator_service.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/code_generator/presentation/code_view_screen.dart:1:1 • dangling_library_doc_comments
+   info • Use 'const' with the constructor to improve performance • lib/features/code_generator/presentation/code_view_screen.dart:78:25 • prefer_const_constructors
+   info • Dangling library doc comment • lib/features/code_generator/state/generator_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/export_system/domain/apk_export_service.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/export_system/domain/export_service.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/export_system/domain/zip_export_service.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: '../../../data_models/project_model.dart' • lib/features/export_system/domain/zip_export_service.dart:4:8 • unused_import
+   info • Use 'const' with the constructor to improve performance • lib/features/export_system/services/build_automation_service.dart:14:12 • prefer_const_constructors
+   info • Dangling library doc comment • lib/features/export_system/services/file_system_service.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/export_system/state/export_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/properties/presentation/properties_panel.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: 'property_field_factory.dart' • lib/features/properties/presentation/properties_panel.dart:9:8 • unused_import
+   info • Dangling library doc comment • lib/features/properties/presentation/property_field_factory.dart:1:1 • dangling_library_doc_comments
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'num'.  • lib/features/properties/presentation/property_field_factory.dart:16:39 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/button_properties_form.dart:29:128 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/button_properties_form.dart:30:131 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/container_properties_form.dart:24:128 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/container_properties_form.dart:25:131 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/container_properties_form.dart:28:135 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/container_properties_form.dart:29:135 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/generic_properties_form.dart:22:128 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/generic_properties_form.dart:23:131 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/generic_properties_form.dart:24:135 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/generic_properties_form.dart:25:135 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/image_properties_form.dart:23:128 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/image_properties_form.dart:24:131 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/text_properties_form.dart:28:128 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/text_properties_form.dart:29:131 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/textfield_properties_form.dart:28:128 • argument_type_not_assignable
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'double?'.  • lib/features/properties/presentation/property_forms/textfield_properties_form.dart:29:131 • argument_type_not_assignable
+   info • Dangling library doc comment • lib/features/properties/state/properties_provider.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: '../../../data_models/widget_node.dart' • lib/features/properties/state/properties_provider.dart:3:8 • unused_import
+   info • Dangling library doc comment • lib/features/widget_library/presentation/draggable_widget_item.dart:1:1 • dangling_library_doc_comments
+  error • The getter 'app_bar' isn't defined for the type 'Icons' • lib/features/widget_library/presentation/draggable_widget_item.dart:125:26 • undefined_getter
+   info • Dangling library doc comment • lib/features/widget_library/presentation/widget_category_item.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/widget_library/presentation/widget_library_panel.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: 'widget_category_item.dart' • lib/features/widget_library/presentation/widget_library_panel.dart:9:8 • unused_import
+warning • The value of the local variable 'searchQuery' isn't used • lib/features/widget_library/presentation/widget_library_panel.dart:19:11 • unused_local_variable
+   info • Dangling library doc comment • lib/features/widget_library/state/widget_library_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/workspace/presentation/menu_bar.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/workspace/presentation/new_project_dialog.dart:1:1 • dangling_library_doc_comments
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:19:3 • ambiguous_import
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:19:36 • ambiguous_import
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:98:28 • ambiguous_import
+  error • Invalid constant value • lib/features/workspace/presentation/new_project_dialog.dart:101:18 • invalid_constant
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:101:18 • ambiguous_import
+  error • Invalid constant value • lib/features/workspace/presentation/new_project_dialog.dart:105:18 • invalid_constant
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:105:18 • ambiguous_import
+  error • Invalid constant value • lib/features/workspace/presentation/new_project_dialog.dart:109:18 • invalid_constant
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:109:18 • ambiguous_import
+  error • Invalid constant value • lib/features/workspace/presentation/new_project_dialog.dart:113:18 • invalid_constant
+  error • The name 'TargetPlatform' is defined in the libraries 'package:flutter/src/foundation/platform.dart' and 'package:visual_flutter_studio/data_models/project_model.dart' • lib/features/workspace/presentation/new_project_dialog.dart:113:18 • ambiguous_import
+  error • The argument type 'dynamic' can't be assigned to the parameter type 'TargetPlatform'.  • lib/features/workspace/presentation/new_project_dialog.dart:132:23 • argument_type_not_assignable
+   info • Dangling library doc comment • lib/features/workspace/presentation/sidebar_resizer.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/features/workspace/presentation/workspace_screen.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: '../../../providers/selection_provider.dart' • lib/features/workspace/presentation/workspace_screen.dart:11:8 • unused_import
+  error • The name 'NewProjectDialog' isn't a class • lib/features/workspace/presentation/workspace_screen.dart:128:47 • creation_with_non_type
+   info • Dangling library doc comment • lib/features/workspace/state/workspace_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/providers/history_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/providers/project_provider.dart:1:1 • dangling_library_doc_comments
+  error • Undefined class 'Offset' • lib/providers/project_provider.dart:158:32 • undefined_class
+  error • Undefined class 'Size' • lib/providers/project_provider.dart:169:34 • undefined_class
+  error • The method 'Offset' isn't defined for the type 'DesignModelNotifier' • lib/providers/project_provider.dart:210:17 • undefined_method
+   info • Dangling library doc comment • lib/providers/screen_manager_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/providers/selection_provider.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/services/file_picker_service.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/services/service_locator.dart:1:1 • dangling_library_doc_comments
+   info • Dangling library doc comment • lib/services/storage_service.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: '../data_models/project_model.dart' • lib/services/storage_service.dart:13:8 • unused_import
+
+159 issues found. (ran in 23.4s)

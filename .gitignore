@@ -1,0 +1,10 @@
+.aider*
+
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+
+*.zip
